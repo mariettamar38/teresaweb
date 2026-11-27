@@ -1,0 +1,11 @@
+AVENTURA FLUVIAL — PUBLICACIÓN EN GITHUB PAGES
+
+Archivos:
+- index.html: página principal del proyecto.
+- AVENTURA_FLUVIAL_JUEGO.html: juego independiente de Teresa.
+
+IMPORTANTE: mantén ambos archivos en la raíz del mismo repositorio. No cambies el nombre del archivo del juego. El botón JUGAR AHORA abre el juego en una pestaña nueva.
+
+Para publicar: crea un repositorio en GitHub, sube estos dos archivos y en Settings > Pages selecciona Deploy from a branch, la rama main y la carpeta /(root). Guarda y espera el enlace de GitHub Pages.
+
+Las imágenes integradas se optimizaron a WebP y el juego ya no está duplicado dentro de la página principal. El archivo del juego conserva sus controles y contenido; solo se comprimieron imágenes incrustadas.
